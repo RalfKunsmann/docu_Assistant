@@ -1,0 +1,43 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "GUI/Windows",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "user_interface",
+            "cwd": "${workspaceFolder}/src",
+            "console": "integratedTerminal"
+         },
+        {
+            "name": "GUI/Linux",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "user_interface",
+            "cwd": "${workspaceFolder}/src",
+            "console": "integratedTerminal",
+            "env": {
+                "FORCE_LOCALE": "de"
+            }
+         },
+        {
+            "name": "Indexing",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "indexing",
+            "cwd": "${workspaceFolder}/src",
+            "console": "integratedTerminal"
+         },
+        {
+            "name": "Python: Aktuelles Modul",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        }
+    ]
+}

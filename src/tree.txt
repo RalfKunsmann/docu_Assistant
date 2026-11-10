@@ -1,0 +1,13 @@
+.
+├── database_access.py
+├── formating.py
+├── general.py
+├── indexing.py
+├── license_dialog.py
+├── logging_config.py
+├── project_setup.py
+├── search_profile.py
+├── settings_dialog.py
+├── text_extraction.py
+├── tree.txt
+└── user_interface.py

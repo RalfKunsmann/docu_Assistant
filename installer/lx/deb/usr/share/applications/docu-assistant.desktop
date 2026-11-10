@@ -1,0 +1,22 @@
+[Desktop Entry]
+Name=Docu Assistant
+Name[de]=Docu-Assistent
+Name[es]=Docu-Asistente
+
+Comment=Document Assistant
+Comment[de]=Dokumenten-Assistent
+Comment[es]=Asistente de documentos
+
+GenericName=Document Assistant
+GenericName[de]=Dokumenten-Assistent
+GenericName[es]=Asistente de documentos
+
+Keywords=document;assistant;
+Keywords[de]=Dokument;Assistent;
+Keywords[es]=documento;asistente;
+
+Exec=docu_assistant
+Icon=docu_assistant
+Terminal=false
+Type=Application
+Categories=Utility;Office;

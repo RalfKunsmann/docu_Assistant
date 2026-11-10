@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "/home/ralfkuns/venvs/docu_assistant/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+  "files.associations": {
+        "**/translations/*.ts": "xml"
+  }
+}
