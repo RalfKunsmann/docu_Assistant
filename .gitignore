@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.venv/
+venv/
+
+installer/lx/build/
+installer/lx/dist/
+installer/lx/artifacts/
+
+installer/win/build/
+installer/win/dist/
+installer/win/artifacts/
